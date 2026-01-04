@@ -1,0 +1,467 @@
+{
+    "chunks": [
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 0.0,
+            "end": 2.6,
+            "text": " First of all, let's talk about our binary AND operator."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 2.6,
+            "end": 5.9,
+            "text": " AND operator is a symbol on your keyboard."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 5.9,
+            "end": 8.5,
+            "text": " You will get ampersand on your keyboard, which is the sign of AND."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 8.5,
+            "end": 10.9,
+            "text": " This is our binary AND operator."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 10.9,
+            "end": 13.200000000000001,
+            "text": " Now, what do we do to write this?"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 13.200000000000001,
+            "end": 14.6,
+            "text": " There are some rules for this."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 14.6,
+            "end": 18.400000000000002,
+            "text": " For example, if you take AND of 0 bit with 0 bit,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 18.400000000000002,
+            "end": 20.2,
+            "text": " then we will get 0 output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 20.2,
+            "end": 23.1,
+            "text": " If you take AND of 0 bit with 1,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 23.1,
+            "end": 25.0,
+            "text": " then also we will get 0 output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 25.0,
+            "end": 28.3,
+            "text": " If we take AND of 1 bit with 0,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 28.3,
+            "end": 30.3,
+            "text": " then we will get 0 output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 30.3,
+            "end": 33.7,
+            "text": " If we take AND of 1 bit with 1 bit,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 33.7,
+            "end": 35.7,
+            "text": " then we will get 1 output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 35.7,
+            "end": 36.8,
+            "text": " So, what are the rules?"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 36.8,
+            "end": 38.8,
+            "text": " Rules of binary AND say that"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 38.8,
+            "end": 41.8,
+            "text": " whenever 1 is ANDed with 1,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 41.8,
+            "end": 44.1,
+            "text": " only then we get 1 in the output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 44.1,
+            "end": 47.5,
+            "text": " That means, only in this case, we will get 1 in the output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 47.5,
+            "end": 50.900000000000006,
+            "text": " In all other cases, we will get 0 in the output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 50.900000000000006,
+            "end": 52.1,
+            "text": " Let's solve a question."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 52.1,
+            "end": 54.900000000000006,
+            "text": " Suppose we want to take AND of 5 with 6."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 54.900000000000006,
+            "end": 57.0,
+            "text": " What is the binary representation of 5?"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 57.1,
+            "end": 59.1,
+            "text": " It is 101."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 59.1,
+            "end": 61.1,
+            "text": " What is the binary representation of 6?"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 61.1,
+            "end": 62.3,
+            "text": " It is 110."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 62.3,
+            "end": 63.9,
+            "text": " If we take AND of both of them,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 63.9,
+            "end": 65.7,
+            "text": " then we start from left."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 65.7,
+            "end": 68.0,
+            "text": " AND of 1 with 0 will be 0."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 68.0,
+            "end": 70.0,
+            "text": " AND of 0 with 1 will be 0."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 70.0,
+            "end": 72.8,
+            "text": " AND of 1 with 1 will be 1."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 72.8,
+            "end": 76.1,
+            "text": " Finally, we will get 100 which is equal to"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 76.1,
+            "end": 78.1,
+            "text": " 4 in decimal number system."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 78.1,
+            "end": 80.9,
+            "text": " Suppose, we take 5 plus 6."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 80.9,
+            "end": 82.2,
+            "text": " What do we get?"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 82.2,
+            "end": 84.1,
+            "text": " We get 11."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 84.19999999999999,
+            "end": 87.19999999999999,
+            "text": " Similarly, if we take 5 AND 6,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 87.19999999999999,
+            "end": 89.19999999999999,
+            "text": " then we will get 4."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 89.19999999999999,
+            "end": 91.89999999999999,
+            "text": " Now, this is being used internally as bitwise operator."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 91.89999999999999,
+            "end": 94.69999999999999,
+            "text": " But, you might be confused about what is happening here."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 94.69999999999999,
+            "end": 96.69999999999999,
+            "text": " But, initially, everyone has some confusion"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 96.69999999999999,
+            "end": 98.69999999999999,
+            "text": " with bitwise operators."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 98.69999999999999,
+            "end": 100.19999999999999,
+            "text": " So, there is nothing to worry."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 100.19999999999999,
+            "end": 101.19999999999999,
+            "text": " What you have to do is,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 101.19999999999999,
+            "end": 103.19999999999999,
+            "text": " whenever you see any bitwise operator,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 103.19999999999999,
+            "end": 105.19999999999999,
+            "text": " simply convert the number in bits"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 105.19999999999999,
+            "end": 107.0,
+            "text": " and then extract the output."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 107.0,
+            "end": 108.19999999999999,
+            "text": " Output will be in bits."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 108.19999999999999,
+            "end": 110.5,
+            "text": " We will convert it again in decimal."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 110.5,
+            "end": 112.8,
+            "text": " So, this way, our conversion will continue."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 112.89999999999999,
+            "end": 115.1,
+            "text": " Let's verify this in code form."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 115.1,
+            "end": 116.3,
+            "text": " What we will do in code is,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 116.3,
+            "end": 118.3,
+            "text": " we will print it."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 118.3,
+            "end": 121.1,
+            "text": " We are going to print 5 AND 6."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 121.1,
+            "end": 123.1,
+            "text": " Let's save and run."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 124.5,
+            "end": 126.5,
+            "text": " We have got answer as 4."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 126.5,
+            "end": 128.5,
+            "text": " Now, there is a small mistake here"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 128.5,
+            "end": 129.3,
+            "text": " that students make."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 129.3,
+            "end": 131.9,
+            "text": " Sometimes, we use double AND instead of AND."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 131.9,
+            "end": 135.9,
+            "text": " Now, double AND checks the AND condition."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 135.9,
+            "end": 138.3,
+            "text": " But, when we use single ampersand,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 138.3,
+            "end": 141.5,
+            "text": " this is our bitwise operator, binary AND."
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 141.6,
+            "end": 143.6,
+            "text": " So, the moral here is,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 143.6,
+            "end": 145.6,
+            "text": " whenever we use bitwise operators,"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 145.6,
+            "end": 147.6,
+            "text": " we should use single symbol"
+        },
+        {
+            "number": "04",
+            "title": "04. Binary AND",
+            "start": 147.6,
+            "end": 149.6,
+            "text": " and not double symbol."
+        }
+    ],
+    "text": " First of all, let's talk about our binary AND operator. AND operator is a symbol on your keyboard. You will get ampersand on your keyboard, which is the sign of AND. This is our binary AND operator. Now, what do we do to write this? There are some rules for this. For example, if you take AND of 0 bit with 0 bit, then we will get 0 output. If you take AND of 0 bit with 1, then also we will get 0 output. If we take AND of 1 bit with 0, then we will get 0 output. If we take AND of 1 bit with 1 bit, then we will get 1 output. So, what are the rules? Rules of binary AND say that whenever 1 is ANDed with 1, only then we get 1 in the output. That means, only in this case, we will get 1 in the output. In all other cases, we will get 0 in the output. Let's solve a question. Suppose we want to take AND of 5 with 6. What is the binary representation of 5? It is 101. What is the binary representation of 6? It is 110. If we take AND of both of them, then we start from left. AND of 1 with 0 will be 0. AND of 0 with 1 will be 0. AND of 1 with 1 will be 1. Finally, we will get 100 which is equal to 4 in decimal number system. Suppose, we take 5 plus 6. What do we get? We get 11. Similarly, if we take 5 AND 6, then we will get 4. Now, this is being used internally as bitwise operator. But, you might be confused about what is happening here. But, initially, everyone has some confusion with bitwise operators. So, there is nothing to worry. What you have to do is, whenever you see any bitwise operator, simply convert the number in bits and then extract the output. Output will be in bits. We will convert it again in decimal. So, this way, our conversion will continue. Let's verify this in code form. What we will do in code is, we will print it. We are going to print 5 AND 6. Let's save and run. We have got answer as 4. Now, there is a small mistake here that students make. Sometimes, we use double AND instead of AND. Now, double AND checks the AND condition. But, when we use single ampersand, this is our bitwise operator, binary AND. So, the moral here is, whenever we use bitwise operators, we should use single symbol and not double symbol."
+}

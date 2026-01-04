@@ -1,0 +1,327 @@
+{
+    "chunks": [
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 0.0,
+            "end": 4.8,
+            "text": " Next question is check if a number is a power of 2 or not."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 4.8,
+            "end": 8.8,
+            "text": " For any number we have to check whether it is a power of 2 or not."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 8.8,
+            "end": 13.200000000000001,
+            "text": " For example, 4 is a power of 2."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 13.200000000000001,
+            "end": 16.6,
+            "text": " 8 is a power of 3."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 16.6,
+            "end": 19.2,
+            "text": " But 7 is not a power of 2."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 19.2,
+            "end": 22.6,
+            "text": " There is a very simple way to check this."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 22.6,
+            "end": 27.8,
+            "text": " Let's represent the numbers in binary."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 28.0,
+            "end": 29.6,
+            "text": " Let's start with 4."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 29.6,
+            "end": 33.6,
+            "text": " 4's binary representation is 0100."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 33.6,
+            "end": 38.2,
+            "text": " If I check 3, it is 011."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 38.2,
+            "end": 41.2,
+            "text": " We can notice a special thing about these two numbers."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 41.2,
+            "end": 46.2,
+            "text": " When we take the AND of these two numbers, the result is always 0."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 46.2,
+            "end": 49.400000000000006,
+            "text": " Let's do the same with 8."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 49.400000000000006,
+            "end": 52.8,
+            "text": " 8's binary representation is 1000."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 52.8,
+            "end": 56.8,
+            "text": " 7's binary representation is 0111."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 56.8,
+            "end": 59.8,
+            "text": " If we take AND of these two numbers, the result is also 0."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 59.8,
+            "end": 63.8,
+            "text": " Similarly, if I do the same with 16."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 63.8,
+            "end": 66.8,
+            "text": " 16 is 1 followed by 5 zeros."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 66.8,
+            "end": 69.8,
+            "text": " 15 is 01111."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 69.8,
+            "end": 72.8,
+            "text": " AND of these two numbers is also 0."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 72.8,
+            "end": 79.8,
+            "text": " If we take any number n in binary which is a power of 2,"
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 79.8,
+            "end": 84.8,
+            "text": " n and n-1 always give us 0."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 84.8,
+            "end": 89.8,
+            "text": " This is a property of binary numbers."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 89.8,
+            "end": 93.8,
+            "text": " We can check the same property with 16 and 15."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 93.8,
+            "end": 96.8,
+            "text": " 16 is going to be this value."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 96.8,
+            "end": 100.8,
+            "text": " 15 is going to be 1, 2, 3, 4, 5."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 100.8,
+            "end": 103.8,
+            "text": " If we take AND of these two numbers, the result is always 0."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 103.8,
+            "end": 110.8,
+            "text": " This happens because in the power of 2, there is always a single 1 in the binary."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 110.8,
+            "end": 114.8,
+            "text": " Here is a single 1, here is a single 1, single 1, single 1."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 114.8,
+            "end": 118.8,
+            "text": " The number which comes before the single 1,"
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 118.8,
+            "end": 123.8,
+            "text": " has zeros on the left and right is entirely followed by 1."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 123.8,
+            "end": 129.8,
+            "text": " Whenever you take AND of these two numbers, the binary AND operator will always give us 0."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 129.8,
+            "end": 135.8,
+            "text": " We are going to use this property whenever we find out whether any number has a power of 2 or not."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 135.8,
+            "end": 137.8,
+            "text": " Let's make a function."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 137.8,
+            "end": 142.8,
+            "text": " We are going to name it public static boolean is power of 2."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 142.8,
+            "end": 145.8,
+            "text": " In this power of 2, we are going to pass a single number which is n."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 145.8,
+            "end": 147.8,
+            "text": " What will we return from here?"
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 147.8,
+            "end": 152.8,
+            "text": " We are going to return n and n-1."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 152.8,
+            "end": 158.8,
+            "text": " If the value of AND operator on n and n-1 is 0,"
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 158.8,
+            "end": 160.8,
+            "text": " then we are going to return true."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 160.8,
+            "end": 164.8,
+            "text": " If the value is not 0, then we are going to return false."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 164.8,
+            "end": 167.8,
+            "text": " Let's pass it first."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 167.8,
+            "end": 169.8,
+            "text": " Let's save and run."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 169.8,
+            "end": 171.8,
+            "text": " We have got true."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 171.8,
+            "end": 177.8,
+            "text": " But if we had written 15, then we would have got false."
+        },
+        {
+            "number": "17",
+            "title": "17. Check If A Number Is Power Of 2 Or Not",
+            "start": 177.8,
+            "end": 185.8,
+            "text": " This is the simplest way to find out whether any number has a power of 2 or not without using any loop."
+        }
+    ],
+    "text": " Next question is check if a number is a power of 2 or not. For any number we have to check whether it is a power of 2 or not. For example, 4 is a power of 2. 8 is a power of 3. But 7 is not a power of 2. There is a very simple way to check this. Let's represent the numbers in binary. Let's start with 4. 4's binary representation is 0100. If I check 3, it is 011. We can notice a special thing about these two numbers. When we take the AND of these two numbers, the result is always 0. Let's do the same with 8. 8's binary representation is 1000. 7's binary representation is 0111. If we take AND of these two numbers, the result is also 0. Similarly, if I do the same with 16. 16 is 1 followed by 5 zeros. 15 is 01111. AND of these two numbers is also 0. If we take any number n in binary which is a power of 2, n and n-1 always give us 0. This is a property of binary numbers. We can check the same property with 16 and 15. 16 is going to be this value. 15 is going to be 1, 2, 3, 4, 5. If we take AND of these two numbers, the result is always 0. This happens because in the power of 2, there is always a single 1 in the binary. Here is a single 1, here is a single 1, single 1, single 1. The number which comes before the single 1, has zeros on the left and right is entirely followed by 1. Whenever you take AND of these two numbers, the binary AND operator will always give us 0. We are going to use this property whenever we find out whether any number has a power of 2 or not. Let's make a function. We are going to name it public static boolean is power of 2. In this power of 2, we are going to pass a single number which is n. What will we return from here? We are going to return n and n-1. If the value of AND operator on n and n-1 is 0, then we are going to return true. If the value is not 0, then we are going to return false. Let's pass it first. Let's save and run. We have got true. But if we had written 15, then we would have got false. This is the simplest way to find out whether any number has a power of 2 or not without using any loop."
+}

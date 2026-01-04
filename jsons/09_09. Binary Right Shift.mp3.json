@@ -1,0 +1,355 @@
+{
+    "chunks": [
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 0.0,
+            "end": 3.36,
+            "text": " Next we will talk about Binary Right Shift Operator."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 3.36,
+            "end": 8.08,
+            "text": " When you write your angular brackets and closing brackets twice,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 8.08,
+            "end": 10.32,
+            "text": " then it becomes a Binary Right Shift Operator."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 10.32,
+            "end": 11.92,
+            "text": " What are the rules?"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 11.92,
+            "end": 12.96,
+            "text": " Rules are very simple."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 12.96,
+            "end": 15.52,
+            "text": " Assume you have a random number"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 15.52,
+            "end": 18.0,
+            "text": " which is taking many spaces."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 18.0,
+            "end": 21.76,
+            "text": " If you right shift it by 2 spaces,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 21.76,
+            "end": 26.240000000000002,
+            "text": " then all the spaces will be squeezed."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 26.240000000000002,
+            "end": 29.6,
+            "text": " The empty spaces will be left as before."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 29.68,
+            "end": 31.44,
+            "text": " The empty spaces will be filled with 0."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 31.44,
+            "end": 35.760000000000005,
+            "text": " The spaces which are left as before,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 35.760000000000005,
+            "end": 39.04,
+            "text": " will be filled with 0."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 39.04,
+            "end": 43.2,
+            "text": " Assume we have as many spaces as we have empty spaces."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 43.2,
+            "end": 48.8,
+            "text": " Now we have to shift all the spaces by 2 spaces."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 48.8,
+            "end": 52.480000000000004,
+            "text": " So these two spaces will be completely filled with 0."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 52.480000000000004,
+            "end": 54.56,
+            "text": " This 1 will be here,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 54.56,
+            "end": 56.0,
+            "text": " this 0 will be here,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 56.0,
+            "end": 57.44,
+            "text": " this 0 will be here,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 57.44,
+            "end": 59.120000000000005,
+            "text": " this 1 will be here,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 59.12,
+            "end": 60.96,
+            "text": " this 0 will be here,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 60.96,
+            "end": 62.32,
+            "text": " this 0 will be here."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 62.32,
+            "end": 66.56,
+            "text": " The last 2 spaces will be filled with 0."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 66.56,
+            "end": 69.84,
+            "text": " So we have right shifted our number bitwise."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 69.84,
+            "end": 71.28,
+            "text": " Now let's see an example."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 71.28,
+            "end": 75.12,
+            "text": " Here 6 should be right shifted to 1."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 75.12,
+            "end": 77.36,
+            "text": " We have represented 6 like this."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 77.36,
+            "end": 80.64,
+            "text": " You can use as many zeros as you want in front of your valid number."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 80.64,
+            "end": 84.72,
+            "text": " Here we have used 3 zeros and then we have written 6 as 110."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 84.72,
+            "end": 87.6,
+            "text": " Now if we right shift it by 1,"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 87.67999999999999,
+            "end": 89.67999999999999,
+            "text": " we will have 6 spaces."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 89.67999999999999,
+            "end": 95.03999999999999,
+            "text": " The first one will be completely empty."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 95.03999999999999,
+            "end": 103.6,
+            "text": " The next one will be filled with 0."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 103.6,
+            "end": 107.03999999999999,
+            "text": " The remaining space will be filled with 0."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 107.03999999999999,
+            "end": 112.08,
+            "text": " So this will be 3 of decimal."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 112.16,
+            "end": 117.92,
+            "text": " So our 6 right shift by 1 is equal to 3 in decimal number system."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 117.92,
+            "end": 121.12,
+            "text": " Now as we had earlier derived a formula in which we had written"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 121.12,
+            "end": 125.03999999999999,
+            "text": " a left shift left shift b is equal to what?"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 125.03999999999999,
+            "end": 127.03999999999999,
+            "text": " a multiplied by 2 to the power b."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 127.03999999999999,
+            "end": 129.52,
+            "text": " Similarly, a small formula will also come here"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 129.52,
+            "end": 132.8,
+            "text": " that a right shift right shift b"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 132.8,
+            "end": 136.8,
+            "text": " has a value of a divided by 2 to the power b."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 136.8,
+            "end": 138.64,
+            "text": " So we can see how it will come."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 138.72,
+            "end": 142.72,
+            "text": " Here we had 6 right shift right shift 1."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 142.72,
+            "end": 145.92,
+            "text": " So its value is 6 divided by 2 to the power 1"
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 145.92,
+            "end": 149.92,
+            "text": " which is equal to 3 which is the same answer."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 149.92,
+            "end": 151.92,
+            "text": " Let's verify it."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 151.92,
+            "end": 156.32,
+            "text": " The one we have to print is going to be 6 right shift right shift 1."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 156.32,
+            "end": 157.92,
+            "text": " Let's save and run."
+        },
+        {
+            "number": "09",
+            "title": "09. Binary Right Shift",
+            "start": 157.92,
+            "end": 159.92,
+            "text": " So the answer we have got is 3."
+        }
+    ],
+    "text": " Next we will talk about Binary Right Shift Operator. When you write your angular brackets and closing brackets twice, then it becomes a Binary Right Shift Operator. What are the rules? Rules are very simple. Assume you have a random number which is taking many spaces. If you right shift it by 2 spaces, then all the spaces will be squeezed. The empty spaces will be left as before. The empty spaces will be filled with 0. The spaces which are left as before, will be filled with 0. Assume we have as many spaces as we have empty spaces. Now we have to shift all the spaces by 2 spaces. So these two spaces will be completely filled with 0. This 1 will be here, this 0 will be here, this 0 will be here, this 1 will be here, this 0 will be here, this 0 will be here. The last 2 spaces will be filled with 0. So we have right shifted our number bitwise. Now let's see an example. Here 6 should be right shifted to 1. We have represented 6 like this. You can use as many zeros as you want in front of your valid number. Here we have used 3 zeros and then we have written 6 as 110. Now if we right shift it by 1, we will have 6 spaces. The first one will be completely empty. The next one will be filled with 0. The remaining space will be filled with 0. So this will be 3 of decimal. So our 6 right shift by 1 is equal to 3 in decimal number system. Now as we had earlier derived a formula in which we had written a left shift left shift b is equal to what? a multiplied by 2 to the power b. Similarly, a small formula will also come here that a right shift right shift b has a value of a divided by 2 to the power b. So we can see how it will come. Here we had 6 right shift right shift 1. So its value is 6 divided by 2 to the power 1 which is equal to 3 which is the same answer. Let's verify it. The one we have to print is going to be 6 right shift right shift 1. Let's save and run. So the answer we have got is 3."
+}

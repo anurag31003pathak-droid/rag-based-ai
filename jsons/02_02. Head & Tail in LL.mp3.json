@@ -1,0 +1,747 @@
+{
+    "chunks": [
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 0.0,
+            "end": 2.4,
+            "text": " Now if I want to create a linked list,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 2.4,
+            "end": 6.9,
+            "text": " there are two special nodes in the linked list that we always mark."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 6.9,
+            "end": 8.3,
+            "text": " Which nodes are they?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 8.3,
+            "end": 10.8,
+            "text": " If I imagine this linked list,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 10.8,
+            "end": 13.4,
+            "text": " I target two nodes in the linked list"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 13.4,
+            "end": 16.2,
+            "text": " or I always store the value of two nodes."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 16.2,
+            "end": 18.5,
+            "text": " One is my head node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 18.5,
+            "end": 20.3,
+            "text": " Head means Sir."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 20.3,
+            "end": 23.1,
+            "text": " And one is my tail node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 23.1,
+            "end": 24.7,
+            "text": " Tail means Ask."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 24.7,
+            "end": 28.6,
+            "text": " So at one time, if I want to track the information of a linked list,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 28.6,
+            "end": 30.200000000000003,
+            "text": " I have two things."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 30.200000000000003,
+            "end": 32.2,
+            "text": " One is my head node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 32.2,
+            "end": 34.2,
+            "text": " And the other is my tail node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 34.2,
+            "end": 38.300000000000004,
+            "text": " Head node is the node that comes first in the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 38.300000000000004,
+            "end": 42.300000000000004,
+            "text": " And tail node is the node that comes last in the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 42.300000000000004,
+            "end": 44.300000000000004,
+            "text": " Here we don't consider null as a tail node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 44.300000000000004,
+            "end": 49.5,
+            "text": " Here we call the last valid node which has a data store as a tail node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 49.5,
+            "end": 52.3,
+            "text": " Now if I have only head data,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 52.3,
+            "end": 56.1,
+            "text": " let's assume that I have only head and tail data in a linked list"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 56.1,
+            "end": 58.1,
+            "text": " and I don't have this node's data."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 58.1,
+            "end": 60.9,
+            "text": " Can I still reach this node?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 60.9,
+            "end": 62.1,
+            "text": " How can I reach?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 62.1,
+            "end": 65.7,
+            "text": " Because I have head, that is, the data of this entire node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 65.7,
+            "end": 67.7,
+            "text": " So I will also have the data of next."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 67.7,
+            "end": 71.5,
+            "text": " And next knows where the next node is going to be."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 71.5,
+            "end": 75.3,
+            "text": " So I will reach this node by taking the value from next."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 75.3,
+            "end": 78.1,
+            "text": " And this node knows where its next node is."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 78.1,
+            "end": 80.7,
+            "text": " So I will reach here by taking the value from here."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 80.7,
+            "end": 82.7,
+            "text": " So whenever we traverse on a linked list,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 82.7,
+            "end": 85.2,
+            "text": " we have the data of only one node at a time."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 85.3,
+            "end": 89.10000000000001,
+            "text": " We extract the next information from the data of that node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 89.10000000000001,
+            "end": 93.9,
+            "text": " And then we move to the next node in the form of a loop."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 93.9,
+            "end": 97.5,
+            "text": " If I want to visualize this thing a little more,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 97.5,
+            "end": 99.5,
+            "text": " then what do we do in a linked list?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 99.5,
+            "end": 103.0,
+            "text": " If I have a linked list in which some data is stored,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 103.0,
+            "end": 105.80000000000001,
+            "text": " and along with it, there is information about its next."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 105.80000000000001,
+            "end": 110.80000000000001,
+            "text": " It has another node that has information about its next."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 110.80000000000001,
+            "end": 113.80000000000001,
+            "text": " There is another node that has information about its next."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 113.89999999999999,
+            "end": 116.89999999999999,
+            "text": " There is another node that has information about its next."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 116.89999999999999,
+            "end": 119.89999999999999,
+            "text": " And finally, its next is pointing to the null value."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 119.89999999999999,
+            "end": 123.89999999999999,
+            "text": " And all these are pointing to their next nodes."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 123.89999999999999,
+            "end": 126.89999999999999,
+            "text": " Can I say that if I only have head,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 126.89999999999999,
+            "end": 129.9,
+            "text": " we keep the tail by default."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 129.9,
+            "end": 131.9,
+            "text": " Tail comes in use in one or two functions."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 131.9,
+            "end": 134.9,
+            "text": " The rest of the operations we perform are in the form of head."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 134.9,
+            "end": 137.9,
+            "text": " That is, we perform in the form of our first node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 137.9,
+            "end": 139.9,
+            "text": " If I only have the head node,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 139.9,
+            "end": 141.9,
+            "text": " then what will I do? I will extract the next of head."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 142.0,
+            "end": 145.0,
+            "text": " Then I can extract the next of the next node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 145.0,
+            "end": 148.0,
+            "text": " Then I can extract the next of the next node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 148.0,
+            "end": 151.0,
+            "text": " And then I can extract the next of the next node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 151.0,
+            "end": 154.0,
+            "text": " And then as soon as I find out that the next node is null,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 154.0,
+            "end": 157.0,
+            "text": " I will know that I have traveled my entire linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 157.0,
+            "end": 165.0,
+            "text": " So in this way, the starting node of the linked list is our head node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 165.0,
+            "end": 168.0,
+            "text": " If there is only a single node in my linked list,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 168.0,
+            "end": 171.0,
+            "text": " that is, it is a single node linked list,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 171.1,
+            "end": 174.1,
+            "text": " then I can say that if there is some data in it and my next is stored,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 174.1,
+            "end": 177.1,
+            "text": " then my head will also point to this node"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 177.1,
+            "end": 180.1,
+            "text": " and my tail will also point to this node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 180.1,
+            "end": 183.1,
+            "text": " And my next is pointing towards the null."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 183.1,
+            "end": 187.1,
+            "text": " So this is the only case where my head and my tail are equal."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 187.1,
+            "end": 192.1,
+            "text": " In all other cases, head and tail are stored on the opposite ends of the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 192.1,
+            "end": 195.1,
+            "text": " Once we are going to create our head and tail."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 195.1,
+            "end": 197.1,
+            "text": " Where will I create them?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 197.1,
+            "end": 200.1,
+            "text": " I have made a node class in my linked list class."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 200.2,
+            "end": 203.2,
+            "text": " Now there is only one head and one tail in the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 203.2,
+            "end": 206.2,
+            "text": " So what can I do with them?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 206.2,
+            "end": 209.2,
+            "text": " I can define them as a property in the class."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 209.2,
+            "end": 212.2,
+            "text": " I will make them static."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 212.2,
+            "end": 215.2,
+            "text": " Public static node head."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 215.2,
+            "end": 218.2,
+            "text": " So my head will also be of my node type."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 218.2,
+            "end": 221.2,
+            "text": " And along with that, another property public static node tail."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 221.2,
+            "end": 226.2,
+            "text": " So in this way, when I have to create a linked list in my main class,"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 226.29999999999998,
+            "end": 229.29999999999998,
+            "text": " I will write linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 229.29999999999998,
+            "end": 232.29999999999998,
+            "text": " LL is equal to new linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 235.29999999999998,
+            "end": 238.29999999999998,
+            "text": " So what did I do with this?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 238.29999999999998,
+            "end": 241.29999999999998,
+            "text": " I have made an object of the same linked list class named LL."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 241.29999999999998,
+            "end": 244.29999999999998,
+            "text": " And in this object, I am going to create all the nodes."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 244.29999999999998,
+            "end": 247.29999999999998,
+            "text": " How can I create?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 247.29999999999998,
+            "end": 250.29999999999998,
+            "text": " I can write linked list.head is equal to new node of 1."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 250.4,
+            "end": 253.4,
+            "text": " So in my linked list, a new node has been created."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 253.4,
+            "end": 256.40000000000003,
+            "text": " In which data has been stored."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 256.40000000000003,
+            "end": 259.40000000000003,
+            "text": " And now I can go to linked list.head."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 259.40000000000003,
+            "end": 262.40000000000003,
+            "text": " And I can store another data there."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 262.40000000000003,
+            "end": 265.40000000000003,
+            "text": " New node of 2."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 265.40000000000003,
+            "end": 268.40000000000003,
+            "text": " So now my linked list head has been stored."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 268.40000000000003,
+            "end": 271.40000000000003,
+            "text": " And it is pointing to a new node."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 271.40000000000003,
+            "end": 274.40000000000003,
+            "text": " Where I have stored data as 2."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 274.40000000000003,
+            "end": 277.40000000000003,
+            "text": " Now here I have not done many things yet."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 277.5,
+            "end": 280.5,
+            "text": " Like I have to initialize tail."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 280.5,
+            "end": 283.5,
+            "text": " I have to change tail in the new values."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 283.5,
+            "end": 286.5,
+            "text": " So all these operations we will not manage by ourselves."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 286.5,
+            "end": 289.5,
+            "text": " That is, to add elements in a linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 289.5,
+            "end": 292.5,
+            "text": " To delete elements, we will not write code directly in the main function."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 292.5,
+            "end": 295.5,
+            "text": " What we will do is make methods."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 295.5,
+            "end": 298.5,
+            "text": " And where will we make these methods?"
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 298.5,
+            "end": 301.5,
+            "text": " We will make these methods in our linked list class."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 301.5,
+            "end": 304.5,
+            "text": " That is, in the linked list class, I will make a method."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 304.6,
+            "end": 307.6,
+            "text": " That will add elements to my linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 307.6,
+            "end": 310.6,
+            "text": " Apart from that, I will make methods that will remove my elements in the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 310.6,
+            "end": 313.6,
+            "text": " I will make a method to print my linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 313.6,
+            "end": 316.6,
+            "text": " I will make methods to search in the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 316.6,
+            "end": 319.6,
+            "text": " So all the operations we are going to do on the linked list."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 319.6,
+            "end": 322.6,
+            "text": " We will not do that main function by ourselves."
+        },
+        {
+            "number": "02",
+            "title": "02. Head & Tail in LL",
+            "start": 322.6,
+            "end": 325.6,
+            "text": " For that, we are going to make proper methods."
+        }
+    ],
+    "text": " Now if I want to create a linked list, there are two special nodes in the linked list that we always mark. Which nodes are they? If I imagine this linked list, I target two nodes in the linked list or I always store the value of two nodes. One is my head node. Head means Sir. And one is my tail node. Tail means Ask. So at one time, if I want to track the information of a linked list, I have two things. One is my head node. And the other is my tail node. Head node is the node that comes first in the linked list. And tail node is the node that comes last in the linked list. Here we don't consider null as a tail node. Here we call the last valid node which has a data store as a tail node. Now if I have only head data, let's assume that I have only head and tail data in a linked list and I don't have this node's data. Can I still reach this node? How can I reach? Because I have head, that is, the data of this entire node. So I will also have the data of next. And next knows where the next node is going to be. So I will reach this node by taking the value from next. And this node knows where its next node is. So I will reach here by taking the value from here. So whenever we traverse on a linked list, we have the data of only one node at a time. We extract the next information from the data of that node. And then we move to the next node in the form of a loop. If I want to visualize this thing a little more, then what do we do in a linked list? If I have a linked list in which some data is stored, and along with it, there is information about its next. It has another node that has information about its next. There is another node that has information about its next. There is another node that has information about its next. And finally, its next is pointing to the null value. And all these are pointing to their next nodes. Can I say that if I only have head, we keep the tail by default. Tail comes in use in one or two functions. The rest of the operations we perform are in the form of head. That is, we perform in the form of our first node. If I only have the head node, then what will I do? I will extract the next of head. Then I can extract the next of the next node. Then I can extract the next of the next node. And then I can extract the next of the next node. And then as soon as I find out that the next node is null, I will know that I have traveled my entire linked list. So in this way, the starting node of the linked list is our head node. If there is only a single node in my linked list, that is, it is a single node linked list, then I can say that if there is some data in it and my next is stored, then my head will also point to this node and my tail will also point to this node. And my next is pointing towards the null. So this is the only case where my head and my tail are equal. In all other cases, head and tail are stored on the opposite ends of the linked list. Once we are going to create our head and tail. Where will I create them? I have made a node class in my linked list class. Now there is only one head and one tail in the linked list. So what can I do with them? I can define them as a property in the class. I will make them static. Public static node head. So my head will also be of my node type. And along with that, another property public static node tail. So in this way, when I have to create a linked list in my main class, I will write linked list. LL is equal to new linked list. So what did I do with this? I have made an object of the same linked list class named LL. And in this object, I am going to create all the nodes. How can I create? I can write linked list.head is equal to new node of 1. So in my linked list, a new node has been created. In which data has been stored. And now I can go to linked list.head. And I can store another data there. New node of 2. So now my linked list head has been stored. And it is pointing to a new node. Where I have stored data as 2. Now here I have not done many things yet. Like I have to initialize tail. I have to change tail in the new values. So all these operations we will not manage by ourselves. That is, to add elements in a linked list. To delete elements, we will not write code directly in the main function. What we will do is make methods. And where will we make these methods? We will make these methods in our linked list class. That is, in the linked list class, I will make a method. That will add elements to my linked list. Apart from that, I will make methods that will remove my elements in the linked list. I will make a method to print my linked list. I will make methods to search in the linked list. So all the operations we are going to do on the linked list. We will not do that main function by ourselves. For that, we are going to make proper methods."
+}

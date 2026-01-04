@@ -1,0 +1,6 @@
+I am teaching JAVA in Apna cllege course course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"01. Introduction To Bit Manipulation","number":"01","start":4.0,"end":8.0,"text":" In this class we will learn some techniques and algorithms"},{"title":"01. If Else","number":"01","start":0.0,"end":4.8,"text":" Hi everyone, in this class we are going to study about conditional statements."},{"title":"01. Introduction to Linked List","number":"01","start":391.0,"end":393.0,"text":" That inside a class."},{"title":"04. Else If","number":"04","start":13.1,"end":15.1,"text":" so what we have learnt before this"},{"title":"01. Introduction to Linked List","number":"01","start":397.0,"end":399.0,"text":" Is the object of that class."}]
+---------------------------------
+"what is taught in this course"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course

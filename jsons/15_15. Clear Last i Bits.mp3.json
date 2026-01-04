@@ -1,0 +1,460 @@
+{
+    "chunks": [
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Next question is to solve the last i bits."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 4.0,
+            "end": 9.0,
+            "text": " Suppose we have a number 15."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 9.0,
+            "end": 11.0,
+            "text": " In 15 we have given i is equal to 2."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 11.0,
+            "end": 14.0,
+            "text": " So we have to clear the last two bits."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 14.0,
+            "end": 17.0,
+            "text": " After clearing the last two bits,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 17.0,
+            "end": 20.0,
+            "text": " we should have a number 1100."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 20.0,
+            "end": 23.0,
+            "text": " In which the last two bits are cleared."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 23.0,
+            "end": 27.0,
+            "text": " These bits are i is equal to 0 and i is equal to 1."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 27.0,
+            "end": 30.0,
+            "text": " So the simple way to do this is"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 30.0,
+            "end": 33.0,
+            "text": " we know when the bits are cleared."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 33.0,
+            "end": 37.0,
+            "text": " Bits are cleared when we take AND with 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 37.0,
+            "end": 40.0,
+            "text": " So whenever AND is taken with 0,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 40.0,
+            "end": 43.0,
+            "text": " then our bit automatically becomes 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 43.0,
+            "end": 46.0,
+            "text": " So in all the remaining numbers, it should be 1."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 46.0,
+            "end": 50.0,
+            "text": " But in the left side, all the bits we have to clear should be 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 50.0,
+            "end": 52.0,
+            "text": " How did we create bitmask?"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " What did our bitmask do?"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 54.0,
+            "end": 56.0,
+            "text": " When we made 1 left shift left shift i,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 56.0,
+            "end": 59.0,
+            "text": " we used to give a number 1 in which"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 59.0,
+            "end": 62.0,
+            "text": " on the right side we have i-1 positions with 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 62.0,
+            "end": 65.0,
+            "text": " On the left side also we have some positions with 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 65.0,
+            "end": 68.0,
+            "text": " But we need an opposite bitmask."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 68.0,
+            "end": 71.0,
+            "text": " We need a bitmask in which here we have 0"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 71.0,
+            "end": 74.0,
+            "text": " but all the places here we have 1."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 74.0,
+            "end": 77.0,
+            "text": " So here we will not make a left shift with 1."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 77.0,
+            "end": 80.0,
+            "text": " We will make a left shift with NOT of 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 80.0,
+            "end": 83.0,
+            "text": " Or with minus 1."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 83.0,
+            "end": 86.0,
+            "text": " When we make a left shift with i-1,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 86.0,
+            "end": 89.0,
+            "text": " then we represent minus 1 with all 1's."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 89.0,
+            "end": 92.0,
+            "text": " This is minus 1 or NOT of 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 92.0,
+            "end": 95.0,
+            "text": " When we make a left shift with i-1,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 95.0,
+            "end": 98.0,
+            "text": " then we will get a number"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 98.0,
+            "end": 103.0,
+            "text": " in which i-1 will be 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 103.0,
+            "end": 106.0,
+            "text": " So here the formula is"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 106.0,
+            "end": 109.0,
+            "text": " that we have to AND our number"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 109.0,
+            "end": 112.0,
+            "text": " with minus 1 left shift left shift i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 112.0,
+            "end": 115.0,
+            "text": " So if our number is 15,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 115.0,
+            "end": 118.0,
+            "text": " then in 15 if we want to clear i-th bit,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 118.0,
+            "end": 121.0,
+            "text": " then here we have given i-2."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 121.0,
+            "end": 124.0,
+            "text": " So according to this our bitmask"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 124.0,
+            "end": 127.0,
+            "text": " is going to be equal to 0, 1, 2, 3."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 127.0,
+            "end": 130.0,
+            "text": " So that will be 1, 1, 0, 0."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 130.0,
+            "end": 133.0,
+            "text": " When we AND with this,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 133.0,
+            "end": 136.0,
+            "text": " then the answer will be 0, 0, 1, 1."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 136.0,
+            "end": 139.0,
+            "text": " So this value we will call"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 139.0,
+            "end": 142.0,
+            "text": " left shift left shift i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 142.0,
+            "end": 145.0,
+            "text": " Or NOT of 0, left shift left shift i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 145.0,
+            "end": 148.0,
+            "text": " Let's code this and see."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 148.0,
+            "end": 151.0,
+            "text": " Let's make a function."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 151.0,
+            "end": 154.0,
+            "text": " public static int clear i bits."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 154.0,
+            "end": 157.0,
+            "text": " We will pass n and pass i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 157.0,
+            "end": 160.0,
+            "text": " Here our bitmask will be"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 160.0,
+            "end": 163.0,
+            "text": " NOT of 0, left shift left shift i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 163.0,
+            "end": 166.0,
+            "text": " Let's do NOT and 0 together."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 166.0,
+            "end": 169.0,
+            "text": " And what we have to return?"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 169.0,
+            "end": 172.0,
+            "text": " Answer will be n and bitmask."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 172.0,
+            "end": 175.0,
+            "text": " Let's call the function with main function."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 175.0,
+            "end": 178.0,
+            "text": " clear i bits."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 178.0,
+            "end": 181.0,
+            "text": " We will pass 10 in n and pass 2 in i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 181.0,
+            "end": 184.0,
+            "text": " In fact, we will pass 15 and 2 in i."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 184.0,
+            "end": 187.0,
+            "text": " Let's analyze the answer."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 187.0,
+            "end": 190.0,
+            "text": " Our answer is 12."
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 190.0,
+            "end": 193.0,
+            "text": " When we observe this value,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 193.0,
+            "end": 196.0,
+            "text": " 2 to the power 2 plus 2 to the power 3,"
+        },
+        {
+            "number": "15",
+            "title": "15. Clear Last i Bits",
+            "start": 196.0,
+            "end": 199.0,
+            "text": " 8 plus 4 is equal to 12."
+        }
+    ],
+    "text": " Next question is to solve the last i bits. Suppose we have a number 15. In 15 we have given i is equal to 2. So we have to clear the last two bits. After clearing the last two bits, we should have a number 1100. In which the last two bits are cleared. These bits are i is equal to 0 and i is equal to 1. So the simple way to do this is we know when the bits are cleared. Bits are cleared when we take AND with 0. So whenever AND is taken with 0, then our bit automatically becomes 0. So in all the remaining numbers, it should be 1. But in the left side, all the bits we have to clear should be 0. How did we create bitmask? What did our bitmask do? When we made 1 left shift left shift i, we used to give a number 1 in which on the right side we have i-1 positions with 0. On the left side also we have some positions with 0. But we need an opposite bitmask. We need a bitmask in which here we have 0 but all the places here we have 1. So here we will not make a left shift with 1. We will make a left shift with NOT of 0. Or with minus 1. When we make a left shift with i-1, then we represent minus 1 with all 1's. This is minus 1 or NOT of 0. When we make a left shift with i-1, then we will get a number in which i-1 will be 0. So here the formula is that we have to AND our number with minus 1 left shift left shift i. So if our number is 15, then in 15 if we want to clear i-th bit, then here we have given i-2. So according to this our bitmask is going to be equal to 0, 1, 2, 3. So that will be 1, 1, 0, 0. When we AND with this, then the answer will be 0, 0, 1, 1. So this value we will call left shift left shift i. Or NOT of 0, left shift left shift i. Let's code this and see. Let's make a function. public static int clear i bits. We will pass n and pass i. Here our bitmask will be NOT of 0, left shift left shift i. Let's do NOT and 0 together. And what we have to return? Answer will be n and bitmask. Let's call the function with main function. clear i bits. We will pass 10 in n and pass 2 in i. In fact, we will pass 15 and 2 in i. Let's analyze the answer. Our answer is 12. When we observe this value, 2 to the power 2 plus 2 to the power 3, 8 plus 4 is equal to 12."
+}

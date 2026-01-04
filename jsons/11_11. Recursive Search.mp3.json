@@ -1,0 +1,1041 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 0.0,
+            "end": 5.4,
+            "text": " Next question is to search in a linked list but this time we will use recursion."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 5.4,
+            "end": 8.64,
+            "text": " I have to search for a key in my linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 8.64,
+            "end": 11.64,
+            "text": " If I get a position, I will return that position."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 11.64,
+            "end": 14.08,
+            "text": " If not, I will return minus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 14.08,
+            "end": 17.080000000000002,
+            "text": " Now what will be the technique of searching it with recursion?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 17.080000000000002,
+            "end": 19.68,
+            "text": " Let's assume I have this linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 19.68,
+            "end": 22.68,
+            "text": " In which some nodes are made."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 22.68,
+            "end": 25.68,
+            "text": " Here is my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 25.68,
+            "end": 29.400000000000002,
+            "text": " Let's assume the key I have is equal to 3."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 29.4,
+            "end": 37.199999999999996,
+            "text": " First of all, I will ask my head if my key exists here."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 37.199999999999996,
+            "end": 42.2,
+            "text": " If my key exists here, I will track it."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 42.2,
+            "end": 46.599999999999994,
+            "text": " If not, I will ask my head if my key exists here."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 46.599999999999994,
+            "end": 49.599999999999994,
+            "text": " If I have duplicate elements,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 49.599999999999994,
+            "end": 55.0,
+            "text": " like I will pass this much linked list to my next function call."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 55.0,
+            "end": 58.4,
+            "text": " And this time I will pass it as my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 58.4,
+            "end": 61.4,
+            "text": " Now what will this linked list do?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 61.4,
+            "end": 64.4,
+            "text": " It will call for this much part."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 64.4,
+            "end": 67.4,
+            "text": " It will pass this much part as a head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 67.4,
+            "end": 70.4,
+            "text": " Now what will the second linked list do?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 70.4,
+            "end": 73.4,
+            "text": " It will call for this much part and pass it as my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 73.4,
+            "end": 76.4,
+            "text": " As soon as my head is annulled,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 76.4,
+            "end": 79.4,
+            "text": " I will pass this much linked list as my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 79.4,
+            "end": 82.4,
+            "text": " This is my first level, this is my second level, this is my third level, this is my fourth level."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 82.4,
+            "end": 85.4,
+            "text": " In the first level, I had a complete linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 86.4,
+            "end": 89.2,
+            "text": " And now, I will pass linked list which equal to my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 89.2,
+            "end": 92.2,
+            "text": " In the second level, I will have this many hulls passed,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 92.2,
+            "end": 95.2,
+            "text": " And now on the third level, I will have this many linked list passing,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 95.2,
+            "end": 98.2,
+            "text": " After this, I will have this many linked list passing,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 98.2,
+            "end": 101.2,
+            "text": " On the fourth level, I will have this many linked list passing,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 101.2,
+            "end": 106.2,
+            "text": " After which I have this many linked list passing."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 106.2,
+            "end": 109.2,
+            "text": " In the fifth level results will pass only null,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 109.2,
+            "end": 112.2,
+            "text": " So as soon as the value of head is equal to the null values,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 112.2,
+            "end": 121.2,
+            "text": " In my base case, if my head is null at any point, I have to return minus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 121.2,
+            "end": 123.2,
+            "text": " That means my key doesn't exist there."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 123.2,
+            "end": 138.2,
+            "text": " Apart from that, I have to search in my upper level or in my smaller linked list to see if the key exists there or not."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 138.2,
+            "end": 144.2,
+            "text": " So, I have to call search every time for my head's next."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 144.2,
+            "end": 151.2,
+            "text": " Now, as soon as the search calls for the next, it will find out if the key exists in my linked list or not."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 151.2,
+            "end": 159.2,
+            "text": " Now, before calling search, I will check if my head's data exists in any point."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 159.2,
+            "end": 163.2,
+            "text": " Because I will not check each node in the linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 163.2,
+            "end": 166.2,
+            "text": " Why not? Because it will be an iterative approach."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 166.2,
+            "end": 174.2,
+            "text": " If I check each node to see if it exists here or there, that is my iterative approach."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 174.2,
+            "end": 178.2,
+            "text": " In recursive approach, I have only one value accessible, that is my head value."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 178.2,
+            "end": 180.2,
+            "text": " That's why I will change my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 180.2,
+            "end": 185.2,
+            "text": " When I pass this linked list, I have made it head. So, I can check its value."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 185.2,
+            "end": 190.2,
+            "text": " When I pass this linked list, I have made it head. So, I can check its value."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 190.2,
+            "end": 195.2,
+            "text": " If I have the whole linked list, I can check only one value, which is my head value."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 195.2,
+            "end": 199.2,
+            "text": " So, every time I will check my head's data to see if it is equal to the key."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 199.2,
+            "end": 203.2,
+            "text": " If it is equal to the key, then I will return 0 from there."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 203.2,
+            "end": 209.2,
+            "text": " Why will I return 0? Because I have not made any parameter to track the index."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 209.2,
+            "end": 217.2,
+            "text": " As soon as 0 is tracked from here, and if any index returns above my search, whose value is minus 1,"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 217.2,
+            "end": 221.2,
+            "text": " then I know that I have not got the value in the rest of the linked list, so I also have to return minus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 221.2,
+            "end": 230.2,
+            "text": " But if it does not happen, if it returns a non-minus 1 value, then I will add 1 to my index, wherever I have got that value."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 230.2,
+            "end": 234.2,
+            "text": " Let me summarize this a little. How will I summarize?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 234.2,
+            "end": 237.2,
+            "text": " First of all, I will make my linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 237.2,
+            "end": 242.2,
+            "text": " My linked list is 1 pointing to 2, pointing to 3, pointing to 4, pointing to null."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 242.2,
+            "end": 245.2,
+            "text": " And this is my head node."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 245.2,
+            "end": 248.2,
+            "text": " What am I going to do in my recursion?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 248.2,
+            "end": 251.2,
+            "text": " First of all, I will always pass my head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 251.2,
+            "end": 254.2,
+            "text": " Now my head is equal to 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 254.2,
+            "end": 258.2,
+            "text": " And the key I have passed is equal to 3."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 258.2,
+            "end": 263.2,
+            "text": " What will I do? First, I will check whether the head is equal to the key or not."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 263.2,
+            "end": 266.2,
+            "text": " So, I will call on another level."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 266.2,
+            "end": 271.2,
+            "text": " Now in the new level, the head of my linked list will be equal to 2."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 271.2,
+            "end": 275.2,
+            "text": " First my head was here, now my head will come here."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 275.2,
+            "end": 280.2,
+            "text": " As soon as my head is 2, I will check again whether the head data is equal to the key data or not."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 280.2,
+            "end": 283.2,
+            "text": " So I will call the upper level."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 283.2,
+            "end": 286.2,
+            "text": " I called the upper level, this time my head became equal to 3."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 286.2,
+            "end": 291.2,
+            "text": " As soon as my head becomes 3, I will check again whether my head is equal to my key."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 291.2,
+            "end": 294.2,
+            "text": " Here the condition of equality has come."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 294.2,
+            "end": 297.2,
+            "text": " So as soon as it becomes equal, I will return 0."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 297.2,
+            "end": 302.2,
+            "text": " From here I returned 0 value and the upper level will be empty."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 302.2,
+            "end": 311.2,
+            "text": " Now I have to check whether the index returned by me is equal to minus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 311.2,
+            "end": 315.2,
+            "text": " I found out that it is not equal to minus 1, but equal to 0."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 315.2,
+            "end": 319.2,
+            "text": " So it means that somewhere at the upper level, the value must have been obtained."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 319.2,
+            "end": 321.2,
+            "text": " Somewhere here the value is obtained."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 321.2,
+            "end": 325.2,
+            "text": " So what I have to do is add my value to it as an index."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 325.2,
+            "end": 331.2,
+            "text": " If I am the head, then according to me, I have got the value at index 0."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 331.2,
+            "end": 334.2,
+            "text": " Because where the value was obtained, my 3 was the head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 334.2,
+            "end": 337.2,
+            "text": " What is the index of the head? The index of the head is 0."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 337.2,
+            "end": 340.2,
+            "text": " So 3 sent its index 0 according to its own."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 340.2,
+            "end": 345.2,
+            "text": " But 2 knows that the value that has returned from there is not the actual index."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 345.2,
+            "end": 346.2,
+            "text": " It is 2 head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 346.2,
+            "end": 351.2,
+            "text": " According to 2 head, it will think that whatever index will return, I have to add 1 to it."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 351.2,
+            "end": 353.2,
+            "text": " Because I was the original head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 353.2,
+            "end": 355.2,
+            "text": " So it returned 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 355.2,
+            "end": 358.2,
+            "text": " So what will it do? It will return 1 value from here."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 358.2,
+            "end": 362.2,
+            "text": " This will be empty from the upper level."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 362.2,
+            "end": 369.2,
+            "text": " Now 1 knows that if it has returned 1, then 1 knows that I was the original head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 369.2,
+            "end": 370.2,
+            "text": " 2 was not."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 370.2,
+            "end": 372.2,
+            "text": " 2 has returned index 1 according to its own."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 372.2,
+            "end": 375.2,
+            "text": " But the original head is this 1 node."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 375.2,
+            "end": 377.2,
+            "text": " So what will this 1 node do?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 377.2,
+            "end": 381.2,
+            "text": " It will add another 1 to this index so that we have the correct index."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 381.2,
+            "end": 383.2,
+            "text": " So it will add another 1 to this and return."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 383.2,
+            "end": 388.2,
+            "text": " So my final index that will come to me will be equal to 2."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 388.2,
+            "end": 391.2,
+            "text": " For this, let's write a code once."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 391.2,
+            "end": 394.2,
+            "text": " What will I do? I will make a new method in the link list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 394.2,
+            "end": 398.2,
+            "text": " Public int recursiveSearch"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 398.2,
+            "end": 401.2,
+            "text": " I am going to pass my key in recursive search."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 401.2,
+            "end": 405.2,
+            "text": " Now can I perform recursion only with this recursive search?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 405.2,
+            "end": 408.2,
+            "text": " In recursion, my head is changing every time."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 408.2,
+            "end": 412.2,
+            "text": " Now the best way to change the head is to make a helper function."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 412.2,
+            "end": 415.2,
+            "text": " Because in this, the parameter will only pass the key."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 415.2,
+            "end": 418.2,
+            "text": " What will I do? I will make a helper function."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 418.2,
+            "end": 420.2,
+            "text": " Public int helper"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 420.2,
+            "end": 425.2,
+            "text": " In the helper, I can pass my node head and my key."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 425.2,
+            "end": 430.2,
+            "text": " And from recursive search, I will return what my helper function will return to me."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 430.2,
+            "end": 433.2,
+            "text": " Head and call for key."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 433.2,
+            "end": 435.2,
+            "text": " So only this much work will be done in recursive search."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 435.2,
+            "end": 437.2,
+            "text": " The rest of the work will be done by my helper function."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 437.2,
+            "end": 440.2,
+            "text": " Helper function is the actual recursive function."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 440.2,
+            "end": 442.2,
+            "text": " What will I do in the helper function?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 442.2,
+            "end": 445.2,
+            "text": " First of all, I will check whether the value of my head is equal to null."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 445.2,
+            "end": 447.2,
+            "text": " This is my base case."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 447.2,
+            "end": 450.2,
+            "text": " As soon as the head is null, I will have to return minus 1 from here."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 450.2,
+            "end": 453.2,
+            "text": " My key does not exist here."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 453.2,
+            "end": 456.2,
+            "text": " What do I have to do in all other cases?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 456.2,
+            "end": 461.2,
+            "text": " First of all, I will check whether the data of my head is equal to my key."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 461.2,
+            "end": 464.2,
+            "text": " If it is equal, then I will return the index according to myself."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 464.2,
+            "end": 467.2,
+            "text": " Whenever the key is on the data of the head, will the index be zero?"
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 468.2,
+            "end": 470.2,
+            "text": " Yes, the index will be zero."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 470.2,
+            "end": 472.2,
+            "text": " So I returned zero."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 472.2,
+            "end": 479.2,
+            "text": " In all other cases, I have to track whether the helper method can find my key in the next of the head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 479.2,
+            "end": 484.2,
+            "text": " If it cannot find it, then my index will be minus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 484.2,
+            "end": 488.2,
+            "text": " In that case, I will return minus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 488.2,
+            "end": 494.2,
+            "text": " And if it finds it, then I have to return index plus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 494.2,
+            "end": 502.2,
+            "text": " Because this level knows that whatever index the next of the head has returned to me is not the correct index."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 502.2,
+            "end": 504.2,
+            "text": " Because I was the original head."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 504.2,
+            "end": 506.2,
+            "text": " So I have to add 1 to it."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 506.2,
+            "end": 508.2,
+            "text": " So I added index plus 1."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 508.2,
+            "end": 511.2,
+            "text": " Now I will call the main function."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 511.2,
+            "end": 514.2,
+            "text": " I am going to make the iterative recursive."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 514.2,
+            "end": 516.2,
+            "text": " Let's save it."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 516.2,
+            "end": 518.2,
+            "text": " And now run."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 518.2,
+            "end": 520.2,
+            "text": " This was my linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 520.2,
+            "end": 522.2,
+            "text": " 1, 2, 3, 4, 5."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 522.2,
+            "end": 524.2,
+            "text": " I searched for node 3."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 524.2,
+            "end": 526.2,
+            "text": " Node 3 is at index equal to 2."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 526.2,
+            "end": 528.2,
+            "text": " So 2 is printed."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 528.2,
+            "end": 530.2,
+            "text": " Then I searched for 10."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 530.2,
+            "end": 532.2,
+            "text": " 10 does not exist anywhere in the linked list."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 532.2,
+            "end": 534.2,
+            "text": " So I printed minus 1 for it."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 534.2,
+            "end": 538.2,
+            "text": " And the time complexity here will be due to the helper method."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 538.2,
+            "end": 540.2,
+            "text": " Which is big of n."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 540.2,
+            "end": 542.2,
+            "text": " It will also take place in linear time."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 542.2,
+            "end": 544.2,
+            "text": " And here space complexity will also be created."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 544.2,
+            "end": 546.2,
+            "text": " Which will be equal to big of n."
+        },
+        {
+            "number": "11",
+            "title": "11. Recursive Search",
+            "start": 546.2,
+            "end": 548.2,
+            "text": " Because this time call stack will occupy space."
+        }
+    ],
+    "text": " Next question is to search in a linked list but this time we will use recursion. I have to search for a key in my linked list. If I get a position, I will return that position. If not, I will return minus 1. Now what will be the technique of searching it with recursion? Let's assume I have this linked list. In which some nodes are made. Here is my head. Let's assume the key I have is equal to 3. First of all, I will ask my head if my key exists here. If my key exists here, I will track it. If not, I will ask my head if my key exists here. If I have duplicate elements, like I will pass this much linked list to my next function call. And this time I will pass it as my head. Now what will this linked list do? It will call for this much part. It will pass this much part as a head. Now what will the second linked list do? It will call for this much part and pass it as my head. As soon as my head is annulled, I will pass this much linked list as my head. This is my first level, this is my second level, this is my third level, this is my fourth level. In the first level, I had a complete linked list. And now, I will pass linked list which equal to my head. In the second level, I will have this many hulls passed, And now on the third level, I will have this many linked list passing, After this, I will have this many linked list passing, On the fourth level, I will have this many linked list passing, After which I have this many linked list passing. In the fifth level results will pass only null, So as soon as the value of head is equal to the null values, In my base case, if my head is null at any point, I have to return minus 1. That means my key doesn't exist there. Apart from that, I have to search in my upper level or in my smaller linked list to see if the key exists there or not. So, I have to call search every time for my head's next. Now, as soon as the search calls for the next, it will find out if the key exists in my linked list or not. Now, before calling search, I will check if my head's data exists in any point. Because I will not check each node in the linked list. Why not? Because it will be an iterative approach. If I check each node to see if it exists here or there, that is my iterative approach. In recursive approach, I have only one value accessible, that is my head value. That's why I will change my head. When I pass this linked list, I have made it head. So, I can check its value. When I pass this linked list, I have made it head. So, I can check its value. If I have the whole linked list, I can check only one value, which is my head value. So, every time I will check my head's data to see if it is equal to the key. If it is equal to the key, then I will return 0 from there. Why will I return 0? Because I have not made any parameter to track the index. As soon as 0 is tracked from here, and if any index returns above my search, whose value is minus 1, then I know that I have not got the value in the rest of the linked list, so I also have to return minus 1. But if it does not happen, if it returns a non-minus 1 value, then I will add 1 to my index, wherever I have got that value. Let me summarize this a little. How will I summarize? First of all, I will make my linked list. My linked list is 1 pointing to 2, pointing to 3, pointing to 4, pointing to null. And this is my head node. What am I going to do in my recursion? First of all, I will always pass my head. Now my head is equal to 1. And the key I have passed is equal to 3. What will I do? First, I will check whether the head is equal to the key or not. So, I will call on another level. Now in the new level, the head of my linked list will be equal to 2. First my head was here, now my head will come here. As soon as my head is 2, I will check again whether the head data is equal to the key data or not. So I will call the upper level. I called the upper level, this time my head became equal to 3. As soon as my head becomes 3, I will check again whether my head is equal to my key. Here the condition of equality has come. So as soon as it becomes equal, I will return 0. From here I returned 0 value and the upper level will be empty. Now I have to check whether the index returned by me is equal to minus 1. I found out that it is not equal to minus 1, but equal to 0. So it means that somewhere at the upper level, the value must have been obtained. Somewhere here the value is obtained. So what I have to do is add my value to it as an index. If I am the head, then according to me, I have got the value at index 0. Because where the value was obtained, my 3 was the head. What is the index of the head? The index of the head is 0. So 3 sent its index 0 according to its own. But 2 knows that the value that has returned from there is not the actual index. It is 2 head. According to 2 head, it will think that whatever index will return, I have to add 1 to it. Because I was the original head. So it returned 1. So what will it do? It will return 1 value from here. This will be empty from the upper level. Now 1 knows that if it has returned 1, then 1 knows that I was the original head. 2 was not. 2 has returned index 1 according to its own. But the original head is this 1 node. So what will this 1 node do? It will add another 1 to this index so that we have the correct index. So it will add another 1 to this and return. So my final index that will come to me will be equal to 2. For this, let's write a code once. What will I do? I will make a new method in the link list. Public int recursiveSearch I am going to pass my key in recursive search. Now can I perform recursion only with this recursive search? In recursion, my head is changing every time. Now the best way to change the head is to make a helper function. Because in this, the parameter will only pass the key. What will I do? I will make a helper function. Public int helper In the helper, I can pass my node head and my key. And from recursive search, I will return what my helper function will return to me. Head and call for key. So only this much work will be done in recursive search. The rest of the work will be done by my helper function. Helper function is the actual recursive function. What will I do in the helper function? First of all, I will check whether the value of my head is equal to null. This is my base case. As soon as the head is null, I will have to return minus 1 from here. My key does not exist here. What do I have to do in all other cases? First of all, I will check whether the data of my head is equal to my key. If it is equal, then I will return the index according to myself. Whenever the key is on the data of the head, will the index be zero? Yes, the index will be zero. So I returned zero. In all other cases, I have to track whether the helper method can find my key in the next of the head. If it cannot find it, then my index will be minus 1. In that case, I will return minus 1. And if it finds it, then I have to return index plus 1. Because this level knows that whatever index the next of the head has returned to me is not the correct index. Because I was the original head. So I have to add 1 to it. So I added index plus 1. Now I will call the main function. I am going to make the iterative recursive. Let's save it. And now run. This was my linked list. 1, 2, 3, 4, 5. I searched for node 3. Node 3 is at index equal to 2. So 2 is printed. Then I searched for 10. 10 does not exist anywhere in the linked list. So I printed minus 1 for it. And the time complexity here will be due to the helper method. Which is big of n. It will also take place in linear time. And here space complexity will also be created. Which will be equal to big of n. Because this time call stack will occupy space."
+}

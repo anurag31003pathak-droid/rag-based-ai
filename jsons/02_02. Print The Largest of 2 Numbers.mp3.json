@@ -1,0 +1,551 @@
+{
+    "chunks": [
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 0.0,
+            "end": 4.0,
+            "text": " Now let's solve a question. The name of the question is Print the largest of two numbers."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 4.0,
+            "end": 8.0,
+            "text": " We have two numbers. One is A and one is B."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 8.0,
+            "end": 10.0,
+            "text": " Some values are stored in both of them."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 10.0,
+            "end": 13.0,
+            "text": " And we have to tell who has the larger value of both of them."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 13.0,
+            "end": 16.0,
+            "text": " Now what will we check for the larger value?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 16.0,
+            "end": 20.0,
+            "text": " For larger value, we will check that is A greater than B?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 20.0,
+            "end": 25.0,
+            "text": " If A is greater than B, then this condition becomes true."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 25.0,
+            "end": 31.0,
+            "text": " In that case, we have to print A."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 31.0,
+            "end": 36.0,
+            "text": " But if it is not true, then this condition becomes false."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 36.0,
+            "end": 41.0,
+            "text": " This is the case of true in IF and this is the case of else."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 41.0,
+            "end": 46.0,
+            "text": " If this condition becomes false, then we will print B."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 46.0,
+            "end": 52.0,
+            "text": " Because if A is not greater than B, then B is greater than A or equal to A."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 52.0,
+            "end": 54.0,
+            "text": " We can also add an equal condition to this."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 54.0,
+            "end": 59.0,
+            "text": " If A is less than or equal to B, then we have to print A."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 59.0,
+            "end": 63.0,
+            "text": " Otherwise, in other cases, B less than A will automatically be in else."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 63.0,
+            "end": 65.0,
+            "text": " So in that case, we will print B."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 65.0,
+            "end": 68.0,
+            "text": " So how can we write conditions for this? How can we write code?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 68.0,
+            "end": 72.0,
+            "text": " We will write IF."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 72.0,
+            "end": 77.0,
+            "text": " What is the condition? The condition is that A is greater than or equal to B."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 78.0,
+            "end": 80.0,
+            "text": " Then we will apply curly braces."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 80.0,
+            "end": 84.0,
+            "text": " And here we will write print A."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 84.0,
+            "end": 87.0,
+            "text": " Then we will apply the statement of else."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 87.0,
+            "end": 90.0,
+            "text": " Again apply curly braces."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 94.0,
+            "end": 99.0,
+            "text": " This is our total code for our if-else condition to find out the largest of two numbers."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 99.0,
+            "end": 101.0,
+            "text": " For this, let us write the code."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 101.0,
+            "end": 103.0,
+            "text": " So what will we do in the main function?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 103.0,
+            "end": 105.0,
+            "text": " Let us make two variables in the main function."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 105.0,
+            "end": 107.0,
+            "text": " Assume that the value of A is 1."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 109.0,
+            "end": 111.0,
+            "text": " We have kept the value of B as 5."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " What to do in that case?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 118.0,
+            "end": 124.0,
+            "text": " In that case, we will print A is largest of two."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 126.0,
+            "end": 128.0,
+            "text": " Otherwise, what will we do?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 128.0,
+            "end": 132.0,
+            "text": " Otherwise, we can print system.out.println."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 133.0,
+            "end": 135.0,
+            "text": " B is largest of two."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 136.0,
+            "end": 140.0,
+            "text": " You must have noticed that I have written else in this line and not in the next line."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 140.0,
+            "end": 148.0,
+            "text": " This code is valid because in Java, any block of statements ends when the statement terminator comes."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " Here the statement terminator has come."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 150.0,
+            "end": 153.0,
+            "text": " So if I want, I can write the next line here."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 153.0,
+            "end": 161.0,
+            "text": " If I want to print system.out.println again, then I can write the same thing in this line."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 162.0,
+            "end": 166.0,
+            "text": " Java does not understand that you have written in the same line or in the next line."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 166.0,
+            "end": 171.0,
+            "text": " Java sees that where you have put semicolon, your line is over."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 171.0,
+            "end": 174.0,
+            "text": " Here one line is over and the other line starts from here."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 174.0,
+            "end": 178.0,
+            "text": " Here curly brace is showing that a block of code is over."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 178.0,
+            "end": 180.0,
+            "text": " That is, so much part is over here."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 180.0,
+            "end": 183.0,
+            "text": " After this, if I want, I can start it from the next line."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 183.0,
+            "end": 185.0,
+            "text": " If I want, I can start from this line."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 185.0,
+            "end": 187.0,
+            "text": " So I think this syntax is a little better."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 187.0,
+            "end": 189.0,
+            "text": " It looks clean."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 189.0,
+            "end": 192.0,
+            "text": " That's why I start my else from this line."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 192.0,
+            "end": 195.0,
+            "text": " Let's save and run."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 197.0,
+            "end": 198.0,
+            "text": " So what was printed?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 198.0,
+            "end": 203.0,
+            "text": " Printed b is the largest of two because b is greater than a and b."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 203.0,
+            "end": 207.0,
+            "text": " Now if I make the value of a 10, then what will be printed in that case?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 207.0,
+            "end": 211.0,
+            "text": " In that case, print will be a is largest of two because if there is a comparison from here,"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 211.0,
+            "end": 215.0,
+            "text": " a is greater than or equal to b, then the statement will be true and will return true."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 215.0,
+            "end": 218.0,
+            "text": " And if it checks that it has returned true, then it has to be executed."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 218.0,
+            "end": 221.0,
+            "text": " If it has returned false, then it has to be executed."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 221.0,
+            "end": 224.0,
+            "text": " And if we want, we can write multiple statements here."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 224.0,
+            "end": 229.0,
+            "text": " Out.println a is greater than or equal to b."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 229.0,
+            "end": 234.0,
+            "text": " So if I execute again, then both statements will be printed."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " Both of these statements will be printed for me."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 236.0,
+            "end": 239.0,
+            "text": " Now one more special thing is that whenever we write if else,"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 239.0,
+            "end": 244.0,
+            "text": " then at the time of else, if we are writing a single statement between our curly braces,"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 244.0,
+            "end": 247.0,
+            "text": " then it is not necessary for us to apply curly braces."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 247.0,
+            "end": 250.0,
+            "text": " We can run our work without curly braces."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 250.0,
+            "end": 254.0,
+            "text": " We usually apply curly braces when there are multiple statements."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 254.0,
+            "end": 259.0,
+            "text": " But when you go inside big companies like Microsoft, Google, Amazon,"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 259.0,
+            "end": 262.0,
+            "text": " then their style sheet is how you have to write code."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 262.0,
+            "end": 267.0,
+            "text": " And usually the style sheets of good companies or many companies I have seen,"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 267.0,
+            "end": 271.0,
+            "text": " then the convention to write in Java is that you have a single line too."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 271.0,
+            "end": 272.0,
+            "text": " What do you do then?"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 272.0,
+            "end": 274.0,
+            "text": " Then you apply curly braces."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 274.0,
+            "end": 276.0,
+            "text": " It is not necessary that there are multiple lines."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 276.0,
+            "end": 280.0,
+            "text": " So the industry standards that you have to learn after going to the company,"
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 280.0,
+            "end": 285.0,
+            "text": " I am showing you now so that we can write very good and very clean code in the interview."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 285.0,
+            "end": 288.0,
+            "text": " So from now on we will get used to writing good clean code."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 288.0,
+            "end": 291.0,
+            "text": " We have completed this question."
+        },
+        {
+            "number": "02",
+            "title": "02. Print The Largest of 2 Numbers",
+            "start": 291.0,
+            "end": 296.0,
+            "text": " We have taken out the largest of the two numbers using conditional if else statements."
+        }
+    ],
+    "text": " Now let's solve a question. The name of the question is Print the largest of two numbers. We have two numbers. One is A and one is B. Some values are stored in both of them. And we have to tell who has the larger value of both of them. Now what will we check for the larger value? For larger value, we will check that is A greater than B? If A is greater than B, then this condition becomes true. In that case, we have to print A. But if it is not true, then this condition becomes false. This is the case of true in IF and this is the case of else. If this condition becomes false, then we will print B. Because if A is not greater than B, then B is greater than A or equal to A. We can also add an equal condition to this. If A is less than or equal to B, then we have to print A. Otherwise, in other cases, B less than A will automatically be in else. So in that case, we will print B. So how can we write conditions for this? How can we write code? We will write IF. What is the condition? The condition is that A is greater than or equal to B. Then we will apply curly braces. And here we will write print A. Then we will apply the statement of else. Again apply curly braces. This is our total code for our if-else condition to find out the largest of two numbers. For this, let us write the code. So what will we do in the main function? Let us make two variables in the main function. Assume that the value of A is 1. We have kept the value of B as 5. What to do in that case? In that case, we will print A is largest of two. Otherwise, what will we do? Otherwise, we can print system.out.println. B is largest of two. You must have noticed that I have written else in this line and not in the next line. This code is valid because in Java, any block of statements ends when the statement terminator comes. Here the statement terminator has come. So if I want, I can write the next line here. If I want to print system.out.println again, then I can write the same thing in this line. Java does not understand that you have written in the same line or in the next line. Java sees that where you have put semicolon, your line is over. Here one line is over and the other line starts from here. Here curly brace is showing that a block of code is over. That is, so much part is over here. After this, if I want, I can start it from the next line. If I want, I can start from this line. So I think this syntax is a little better. It looks clean. That's why I start my else from this line. Let's save and run. So what was printed? Printed b is the largest of two because b is greater than a and b. Now if I make the value of a 10, then what will be printed in that case? In that case, print will be a is largest of two because if there is a comparison from here, a is greater than or equal to b, then the statement will be true and will return true. And if it checks that it has returned true, then it has to be executed. If it has returned false, then it has to be executed. And if we want, we can write multiple statements here. Out.println a is greater than or equal to b. So if I execute again, then both statements will be printed. Both of these statements will be printed for me. Now one more special thing is that whenever we write if else, then at the time of else, if we are writing a single statement between our curly braces, then it is not necessary for us to apply curly braces. We can run our work without curly braces. We usually apply curly braces when there are multiple statements. But when you go inside big companies like Microsoft, Google, Amazon, then their style sheet is how you have to write code. And usually the style sheets of good companies or many companies I have seen, then the convention to write in Java is that you have a single line too. What do you do then? Then you apply curly braces. It is not necessary that there are multiple lines. So the industry standards that you have to learn after going to the company, I am showing you now so that we can write very good and very clean code in the interview. So from now on we will get used to writing good clean code. We have completed this question. We have taken out the largest of the two numbers using conditional if else statements."
+}

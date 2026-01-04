@@ -1,0 +1,495 @@
+{
+    "chunks": [
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 0.0,
+            "end": 5.5,
+            "text": " Now in conditional statements we will see a special operator which is called ternary operator"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 5.5,
+            "end": 10.0,
+            "text": " Till now we have heard in the chapter of operators that there is a binary operator"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 10.0,
+            "end": 13.0,
+            "text": " Why is it called binary? Because it has two operands"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 14.5,
+            "end": 17.0,
+            "text": " Apart from that we have heard that there are unary operators"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 17.0,
+            "end": 20.5,
+            "text": " Why are they called unary operators? Because it has one operand"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 21.5,
+            "end": 23.5,
+            "text": " Now we are going to study ternary operators"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 23.5,
+            "end": 26.0,
+            "text": " Ternary means three operands"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 26.5,
+            "end": 31.0,
+            "text": " So when we operate with three operands then we use ternary operator"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 31.0,
+            "end": 35.0,
+            "text": " Ternary operator is another way of writing FLs"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 35.0,
+            "end": 38.5,
+            "text": " We can combine FLs and write them in a single line"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 38.5,
+            "end": 42.0,
+            "text": " Now we usually don't use ternary operator that much"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 42.0,
+            "end": 45.0,
+            "text": " But we should know how ternary operator works"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 45.0,
+            "end": 49.0,
+            "text": " C++ terminary operator looks like this"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 49.0,
+            "end": 50.5,
+            "text": " It is also there in other languages"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 50.5,
+            "end": 53.0,
+            "text": " So we should know how syntax works"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 53.0,
+            "end": 57.0,
+            "text": " In ternary operator we check a condition like this"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 57.0,
+            "end": 60.0,
+            "text": " We write condition?"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 60.0,
+            "end": 65.0,
+            "text": " As soon as we write ? compiler will know that we are trying to check this condition"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 65.0,
+            "end": 68.5,
+            "text": " Now compiler has to tell whether this condition is true or false"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 68.5,
+            "end": 74.5,
+            "text": " If condition is true then this statement is executed in that case"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 74.5,
+            "end": 80.0,
+            "text": " Otherwise semicolon means otherwise"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 80.5,
+            "end": 84.5,
+            "text": " Otherwise if condition is false then this statement will be executed"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 84.5,
+            "end": 88.5,
+            "text": " So we check a condition by writing ?"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 88.5,
+            "end": 91.5,
+            "text": " If condition is true then our statement will be executed"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 91.5,
+            "end": 93.5,
+            "text": " Which we have written after ?"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 93.5,
+            "end": 97.5,
+            "text": " Otherwise our statement will be executed"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 97.5,
+            "end": 100.5,
+            "text": " And if any value is returning from this statement"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 100.5,
+            "end": 103.0,
+            "text": " Usually any value is returning from this statement"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 103.0,
+            "end": 107.0,
+            "text": " So that value will be stored in this variable"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 107.0,
+            "end": 109.0,
+            "text": " So we write ?"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 109.0,
+            "end": 114.0,
+            "text": " So that result of these statements will be stored in the variable"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 114.0,
+            "end": 117.0,
+            "text": " Let's take an example"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 117.0,
+            "end": 122.0,
+            "text": " In example we check condition 5 greater than 3"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 122.0,
+            "end": 124.0,
+            "text": " What is 5 greater than 3?"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " This condition will give us true return"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 126.0,
+            "end": 129.0,
+            "text": " If it gives true return then this 5"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 129.0,
+            "end": 131.0,
+            "text": " This is our statement 1"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 131.0,
+            "end": 135.0,
+            "text": " Value of 5 will be stored in this larger"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 138.0,
+            "end": 142.0,
+            "text": " This larger should be of integer type"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 142.0,
+            "end": 146.0,
+            "text": " But if this condition is false"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 146.0,
+            "end": 151.0,
+            "text": " If we write 3 greater than 5 then this 3 will be stored here"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 151.0,
+            "end": 156.0,
+            "text": " Second example is that we are checking whether any number is even"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 156.0,
+            "end": 160.0,
+            "text": " So 5 modulo 2 is equal to 0"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 160.0,
+            "end": 164.0,
+            "text": " If it is then statement 1 is even"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 164.0,
+            "end": 168.0,
+            "text": " So here type of our number will be stored in this string"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 168.0,
+            "end": 171.0,
+            "text": " If it is not even then it will be stored in string"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 171.0,
+            "end": 175.0,
+            "text": " Let's write this statement in our code"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 175.0,
+            "end": 178.0,
+            "text": " We will define a number"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 178.0,
+            "end": 181.0,
+            "text": " Int number is equal to 4"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 181.0,
+            "end": 185.0,
+            "text": " Now we are going to check whether number is odd or even"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 185.0,
+            "end": 187.0,
+            "text": " But we will not check it with fl"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 187.0,
+            "end": 190.0,
+            "text": " We will check it using our ternary operator"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 190.0,
+            "end": 194.0,
+            "text": " We will write number question mark"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 194.0,
+            "end": 202.0,
+            "text": " If number is even then condition will be number modulo 2"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " Equal to equal to 0"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 204.0,
+            "end": 209.0,
+            "text": " First we took modulo with 2 and then check it with equal to 0"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 209.0,
+            "end": 215.0,
+            "text": " If this condition is true then we have to store even in that case"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 215.0,
+            "end": 219.0,
+            "text": " But if it is false then we have to store odd in that case"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 219.0,
+            "end": 221.0,
+            "text": " Where will we store it?"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 221.0,
+            "end": 224.0,
+            "text": " We will store it in this variable"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 224.0,
+            "end": 227.0,
+            "text": " String type is type"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 229.0,
+            "end": 234.0,
+            "text": " And then we will print the type of number"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 234.0,
+            "end": 237.0,
+            "text": " Let's run it"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 237.0,
+            "end": 240.0,
+            "text": " This number is of even type"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 240.0,
+            "end": 243.0,
+            "text": " So here number modulo 2 will return 0"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 243.0,
+            "end": 245.0,
+            "text": " It will be true with 0"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 245.0,
+            "end": 247.0,
+            "text": " This statement will be executed"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 247.0,
+            "end": 249.0,
+            "text": " It will be stored in type"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 249.0,
+            "end": 251.0,
+            "text": " And we will print type which is even"
+        },
+        {
+            "number": "07",
+            "title": "07. Ternary Operator",
+            "start": 251.0,
+            "end": 257.0,
+            "text": " If it is 5 and I run this code then it will be odd"
+        }
+    ],
+    "text": " Now in conditional statements we will see a special operator which is called ternary operator Till now we have heard in the chapter of operators that there is a binary operator Why is it called binary? Because it has two operands Apart from that we have heard that there are unary operators Why are they called unary operators? Because it has one operand Now we are going to study ternary operators Ternary means three operands So when we operate with three operands then we use ternary operator Ternary operator is another way of writing FLs We can combine FLs and write them in a single line Now we usually don't use ternary operator that much But we should know how ternary operator works C++ terminary operator looks like this It is also there in other languages So we should know how syntax works In ternary operator we check a condition like this We write condition? As soon as we write ? compiler will know that we are trying to check this condition Now compiler has to tell whether this condition is true or false If condition is true then this statement is executed in that case Otherwise semicolon means otherwise Otherwise if condition is false then this statement will be executed So we check a condition by writing ? If condition is true then our statement will be executed Which we have written after ? Otherwise our statement will be executed And if any value is returning from this statement Usually any value is returning from this statement So that value will be stored in this variable So we write ? So that result of these statements will be stored in the variable Let's take an example In example we check condition 5 greater than 3 What is 5 greater than 3? This condition will give us true return If it gives true return then this 5 This is our statement 1 Value of 5 will be stored in this larger This larger should be of integer type But if this condition is false If we write 3 greater than 5 then this 3 will be stored here Second example is that we are checking whether any number is even So 5 modulo 2 is equal to 0 If it is then statement 1 is even So here type of our number will be stored in this string If it is not even then it will be stored in string Let's write this statement in our code We will define a number Int number is equal to 4 Now we are going to check whether number is odd or even But we will not check it with fl We will check it using our ternary operator We will write number question mark If number is even then condition will be number modulo 2 Equal to equal to 0 First we took modulo with 2 and then check it with equal to 0 If this condition is true then we have to store even in that case But if it is false then we have to store odd in that case Where will we store it? We will store it in this variable String type is type And then we will print the type of number Let's run it This number is of even type So here number modulo 2 will return 0 It will be true with 0 This statement will be executed It will be stored in type And we will print type which is even If it is 5 and I run this code then it will be odd"
+}

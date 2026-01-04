@@ -1,0 +1,11 @@
+You're looking to learn about the Java course we have here at Apna College.
+
+So, if you want to know what's being taught in this course, let me guide you through the video chunks. 
+
+The first thing you'll notice is that there are some introductory videos which talk a bit about the basics of the class, but then it delves into specific topics such as conditional statements and linked lists.
+
+One of these videos, specifically titled "If Else", starts at 0 seconds and goes up to 4.8 seconds - so yes, you can learn how to use if-else statements in Java from this video! 
+
+And the other introductory one teaches a bit about linked list concepts but only for like 2 seconds. However, don't worry about that; it's still a good starting point.
+
+The main course material is probably found in the other videos where you'll learn more advanced topics such as bit manipulation and else if conditions (again, around the same timestamp).

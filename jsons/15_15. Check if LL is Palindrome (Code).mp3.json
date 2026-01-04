@@ -1,0 +1,831 @@
+{
+    "chunks": [
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 0.0,
+            "end": 7.5200000000000005,
+            "text": " I will write a function for code, I already have findMid, this is my helper function, I will use this function"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 8.32,
+            "end": 13.120000000000001,
+            "text": " Now to find out palindrome, I write a function public boolean, it will return true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 14.44,
+            "end": 16.84,
+            "text": " If palindrome is there, it will return false"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 17.64,
+            "end": 18.84,
+            "text": " I give it a name"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 20.28,
+            "end": 22.28,
+            "text": " CheckPalindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 23.2,
+            "end": 26.96,
+            "text": " I don't have to pass anything inside checkPalindrome, I already have my linked list"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 27.68,
+            "end": 32.24,
+            "text": " The first step is to findMid"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 33.36,
+            "end": 37.68,
+            "text": " Step 2 is to reverse second half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 38.68,
+            "end": 47.040000000000006,
+            "text": " Step 3 is to check left half and right half for palindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 47.64,
+            "end": 51.760000000000005,
+            "text": " Before writing these three steps, I will write my base case and corner case"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 52.16,
+            "end": 57.36,
+            "text": " If my head is equal to null, means my linked list is empty"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 57.839999999999996,
+            "end": 62.16,
+            "text": " Or my head's next is equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 62.8,
+            "end": 66.32,
+            "text": " If head's next is equal to null, means there is only one element in the linked list"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 66.64,
+            "end": 73.36,
+            "text": " If linked list is empty or there is only one node in the linked list, then linked list automatically becomes palindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 73.75999999999999,
+            "end": 75.75999999999999,
+            "text": " I will return true from here"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 76.72,
+            "end": 90.56,
+            "text": " Now for step 1, I will call findMidNode function and it will return my middle node"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 91.04,
+            "end": 97.36000000000001,
+            "text": " I will call findMid function and pass my head inside it"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 97.68,
+            "end": 105.52000000000001,
+            "text": " Now I have my middle node, I have to reverse my second half, means I will reverse the part that starts from midNode"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 105.84,
+            "end": 108.80000000000001,
+            "text": " To reverse, I will write my reverse steps"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 109.28,
+            "end": 112.56,
+            "text": " Now I have to define three variables in reverse step"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 112.56,
+            "end": 116.72,
+            "text": " One is my previous, previous will be equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 117.12,
+            "end": 120.32000000000001,
+            "text": " One is my current, current will be midNode"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 120.88000000000001,
+            "end": 122.4,
+            "text": " One is my next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 122.88000000000001,
+            "end": 127.2,
+            "text": " Now I will run a loop till my current is not equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 127.52000000000001,
+            "end": 134.88,
+            "text": " You will notice that I am writing the same code as I wrote in reverse function"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 134.96,
+            "end": 140.4,
+            "text": " In fact, reverse function is here, I am writing the same code"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 140.72,
+            "end": 145.44,
+            "text": " But there will be a single change in this code, initialization will be different"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 145.76,
+            "end": 147.76,
+            "text": " Means here current was head in the beginning"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 148.07999999999998,
+            "end": 152.32,
+            "text": " Because I have to reverse only second half, so current will become middle node in the beginning"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 152.88,
+            "end": 155.68,
+            "text": " Now how to reverse, first find out next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " Next is equal to current's next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 158.48,
+            "end": 161.76,
+            "text": " After that I have to make current's next equal to previous"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 162.4,
+            "end": 163.92,
+            "text": " Previous is equal to current"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 164.39999999999998,
+            "end": 166.95999999999998,
+            "text": " And my current is equal to next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 167.44,
+            "end": 170.64,
+            "text": " In this way, I have reversed my linked list"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 173.35999999999999,
+            "end": 178.48,
+            "text": " Now at last, I will take one more parameter or one more variable with the name right"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 178.72,
+            "end": 183.11999999999998,
+            "text": " What will this right do, this is my right or I can call it right's head"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 184.64,
+            "end": 187.67999999999998,
+            "text": " Right half's head, right half head"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 188.23999999999998,
+            "end": 191.44,
+            "text": " What will this become, this will become my previous"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 191.76,
+            "end": 197.44,
+            "text": " As soon as my current is null, means my previous was on the last node"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 197.68,
+            "end": 199.68,
+            "text": " Now it will become my head of second half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 200.0,
+            "end": 202.24,
+            "text": " So my previous will become my right half head"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 202.56,
+            "end": 206.64,
+            "text": " Can I say what is my left half head, that is my head value"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 206.88,
+            "end": 208.88,
+            "text": " Here will come a statement terminator"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 209.12,
+            "end": 214.16,
+            "text": " So my right half head will become my previous, my left half head will become my head"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 214.56,
+            "end": 220.64,
+            "text": " Now I have to perform step 3, to perform step 3 I will check if my left half is equal to my right half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 220.72,
+            "end": 224.88,
+            "text": " Now I will run a loop, this loop will run until my right is equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 224.88,
+            "end": 228.23999999999998,
+            "text": " Means I should not reach null while coming back from second half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 228.39999999999998,
+            "end": 234.23999999999998,
+            "text": " Till then I have to check whether my left data is not equal to right data"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 235.35999999999999,
+            "end": 240.39999999999998,
+            "text": " Wherever it is not equal to, means where the data of left half is not matched with the data of right half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 240.64,
+            "end": 245.27999999999997,
+            "text": " There I found out that this is not palindrome and from there I can get false return"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 245.44,
+            "end": 247.83999999999997,
+            "text": " So from here I will return false"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 248.0,
+            "end": 252.8,
+            "text": " And if this is true, then I will update both and check for next nodes"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 253.12,
+            "end": 255.12,
+            "text": " So I will make left as next of left"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 257.76,
+            "end": 260.72,
+            "text": " And I will make right as next of right"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 261.2,
+            "end": 263.84000000000003,
+            "text": " So this is left next and this is right next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 264.08,
+            "end": 268.8,
+            "text": " And I checked like this, till when I checked, till my right is not null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 269.04,
+            "end": 272.48,
+            "text": " And what I will return in last, I will return true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 272.72,
+            "end": 276.64,
+            "text": " Means if I did not get false return even once, means I did not get mismatching values"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 276.71999999999997,
+            "end": 280.47999999999996,
+            "text": " If I did not get mismatching values, then I have to return true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 280.47999999999996,
+            "end": 283.44,
+            "text": " Means my linked list is a palindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 283.44,
+            "end": 285.68,
+            "text": " I will summarize this a little"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 285.91999999999996,
+            "end": 289.52,
+            "text": " I summarized and checked palindrome in three steps"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 289.76,
+            "end": 294.15999999999997,
+            "text": " First step was to find out middle node, for that I used my slow fast approach"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 294.4,
+            "end": 300.15999999999997,
+            "text": " As soon as fast pointer will reach my last, my slow pointer will reach half of the linked list"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 300.15999999999997,
+            "end": 301.84,
+            "text": " So I got mid node"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 301.84,
+            "end": 303.59999999999997,
+            "text": " Step 2 was reverse second half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 303.84000000000003,
+            "end": 310.48,
+            "text": " So if I take current as middle node, then I can reverse second half by writing same operations"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 310.48,
+            "end": 314.0,
+            "text": " Then I took out right half head which was my previous"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 314.0,
+            "end": 316.56,
+            "text": " And I took out left half head which was my head"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 316.56,
+            "end": 319.36,
+            "text": " Then I checked, till my right is not equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 319.36,
+            "end": 324.08000000000004,
+            "text": " If my left data is not equal to my right data, then I will return false"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 324.08000000000004,
+            "end": 327.28000000000003,
+            "text": " Otherwise, I will update them and check again"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 327.28000000000003,
+            "end": 329.52000000000004,
+            "text": " And in last I will return true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 329.59999999999997,
+            "end": 336.32,
+            "text": " So here I have completed my check palindrome and here I have completed my find mid function"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 336.32,
+            "end": 338.96,
+            "text": " What I am going to do is, in main function"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 338.96,
+            "end": 342.0,
+            "text": " I have already made a palindrome linked list"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 342.0,
+            "end": 343.28,
+            "text": " And this linked list looks like this"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 343.28,
+            "end": 348.4,
+            "text": " 1 point to 2, 2 point to 3, 2 point to 2 and 2 point to 1"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 348.4,
+            "end": 357.59999999999997,
+            "text": " I will print this and after that I am going to call checklinkedlist.checkpalindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 357.68,
+            "end": 359.28000000000003,
+            "text": " Let's save and run"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 363.92,
+            "end": 365.12,
+            "text": " What is the output?"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 365.12,
+            "end": 366.16,
+            "text": " Output is true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 367.84000000000003,
+            "end": 373.52000000000004,
+            "text": " If I remove this node and now my linked list will be 1 to 2"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 374.40000000000003,
+            "end": 376.0,
+            "text": " If I save and run"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 378.64000000000004,
+            "end": 380.32000000000005,
+            "text": " So this time also output is true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 380.32000000000005,
+            "end": 382.08000000000004,
+            "text": " That means we have missed something"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 383.52000000000004,
+            "end": 386.32000000000005,
+            "text": " We had written base case of check palindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 386.4,
+            "end": 390.48,
+            "text": " Here I have written not equal to null, I have to make it equal to equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 390.48,
+            "end": 394.96,
+            "text": " Because if it is true for not equal to null, then it will return true in every condition"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 394.96,
+            "end": 399.44,
+            "text": " So here if head.next is null, then I will return true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 399.44,
+            "end": 401.36,
+            "text": " Let's save and run again"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 401.92,
+            "end": 404.64,
+            "text": " So this time output will be false equal"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 404.64,
+            "end": 406.48,
+            "text": " In fact, I can make one more linked list"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 406.48,
+            "end": 409.52,
+            "text": " If I make it 1 to 1, it will be 1 to 1"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 410.08,
+            "end": 412.48,
+            "text": " In that case, true will return to me"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 413.44,
+            "end": 417.6,
+            "text": " So this way we check whether my linked list is a palindrome or not"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 417.6,
+            "end": 419.76,
+            "text": " I will summarize this a little more"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 419.76,
+            "end": 423.84000000000003,
+            "text": " I have written two functions, one of them is my check palindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 423.84000000000003,
+            "end": 431.84000000000003,
+            "text": " Check palindrome first checks if head.next is null, then my linked list is always a palindrome"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 431.84000000000003,
+            "end": 433.84000000000003,
+            "text": " After that I find out the middle"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 433.84000000000003,
+            "end": 435.28000000000003,
+            "text": " How to find out the middle?"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 435.28000000000003,
+            "end": 436.64000000000004,
+            "text": " With slow fast approach"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 436.64000000000004,
+            "end": 440.72,
+            "text": " In which I increase the slow pointer from plus 1 and increase the fast pointer from plus 2"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 440.72,
+            "end": 446.32000000000005,
+            "text": " As soon as the fast pointer reaches the last, my slow pointer will reach the middle"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 446.32000000000005,
+            "end": 449.04,
+            "text": " So I have returned the value of the middle node here"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 449.04,
+            "end": 451.52000000000004,
+            "text": " Then my second step was to reverse the second half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 451.52000000000004,
+            "end": 455.84000000000003,
+            "text": " So I have taken the same three variables, current, previous and next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 455.84000000000003,
+            "end": 459.12,
+            "text": " Now I have performed four steps, initialized next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 459.12,
+            "end": 464.24,
+            "text": " After that, I changed the value of current next, then updated previous and current"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 464.32,
+            "end": 471.2,
+            "text": " In the last, I took the head of the previous half and the head of the left half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 471.2,
+            "end": 474.56,
+            "text": " Then I checked that until the right half is not equal to null"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 474.56,
+            "end": 483.44,
+            "text": " That is, until the middle of the second half is not over, I will keep comparing the left half with the right half"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 483.44,
+            "end": 486.56,
+            "text": " If not equal to is found anywhere, then I return false"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 486.56,
+            "end": 491.92,
+            "text": " In all other cases, I updated the left half from next and the right half from next"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 491.92,
+            "end": 494.16,
+            "text": " And in the last, I returned true"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 494.16,
+            "end": 496.96000000000004,
+            "text": " So in this way, we can check in any question"
+        },
+        {
+            "number": "15",
+            "title": "15. Check if LL is Palindrome (Code)",
+            "start": 496.96000000000004,
+            "end": 500.88000000000005,
+            "text": " In the question of linked list, if a linked list is a palindrome or not"
+        }
+    ],
+    "text": " I will write a function for code, I already have findMid, this is my helper function, I will use this function Now to find out palindrome, I write a function public boolean, it will return true If palindrome is there, it will return false I give it a name CheckPalindrome I don't have to pass anything inside checkPalindrome, I already have my linked list The first step is to findMid Step 2 is to reverse second half Step 3 is to check left half and right half for palindrome Before writing these three steps, I will write my base case and corner case If my head is equal to null, means my linked list is empty Or my head's next is equal to null If head's next is equal to null, means there is only one element in the linked list If linked list is empty or there is only one node in the linked list, then linked list automatically becomes palindrome I will return true from here Now for step 1, I will call findMidNode function and it will return my middle node I will call findMid function and pass my head inside it Now I have my middle node, I have to reverse my second half, means I will reverse the part that starts from midNode To reverse, I will write my reverse steps Now I have to define three variables in reverse step One is my previous, previous will be equal to null One is my current, current will be midNode One is my next Now I will run a loop till my current is not equal to null You will notice that I am writing the same code as I wrote in reverse function In fact, reverse function is here, I am writing the same code But there will be a single change in this code, initialization will be different Means here current was head in the beginning Because I have to reverse only second half, so current will become middle node in the beginning Now how to reverse, first find out next Next is equal to current's next After that I have to make current's next equal to previous Previous is equal to current And my current is equal to next In this way, I have reversed my linked list Now at last, I will take one more parameter or one more variable with the name right What will this right do, this is my right or I can call it right's head Right half's head, right half head What will this become, this will become my previous As soon as my current is null, means my previous was on the last node Now it will become my head of second half So my previous will become my right half head Can I say what is my left half head, that is my head value Here will come a statement terminator So my right half head will become my previous, my left half head will become my head Now I have to perform step 3, to perform step 3 I will check if my left half is equal to my right half Now I will run a loop, this loop will run until my right is equal to null Means I should not reach null while coming back from second half Till then I have to check whether my left data is not equal to right data Wherever it is not equal to, means where the data of left half is not matched with the data of right half There I found out that this is not palindrome and from there I can get false return So from here I will return false And if this is true, then I will update both and check for next nodes So I will make left as next of left And I will make right as next of right So this is left next and this is right next And I checked like this, till when I checked, till my right is not null And what I will return in last, I will return true Means if I did not get false return even once, means I did not get mismatching values If I did not get mismatching values, then I have to return true Means my linked list is a palindrome I will summarize this a little I summarized and checked palindrome in three steps First step was to find out middle node, for that I used my slow fast approach As soon as fast pointer will reach my last, my slow pointer will reach half of the linked list So I got mid node Step 2 was reverse second half So if I take current as middle node, then I can reverse second half by writing same operations Then I took out right half head which was my previous And I took out left half head which was my head Then I checked, till my right is not equal to null If my left data is not equal to my right data, then I will return false Otherwise, I will update them and check again And in last I will return true So here I have completed my check palindrome and here I have completed my find mid function What I am going to do is, in main function I have already made a palindrome linked list And this linked list looks like this 1 point to 2, 2 point to 3, 2 point to 2 and 2 point to 1 I will print this and after that I am going to call checklinkedlist.checkpalindrome Let's save and run What is the output? Output is true If I remove this node and now my linked list will be 1 to 2 If I save and run So this time also output is true That means we have missed something We had written base case of check palindrome Here I have written not equal to null, I have to make it equal to equal to null Because if it is true for not equal to null, then it will return true in every condition So here if head.next is null, then I will return true Let's save and run again So this time output will be false equal In fact, I can make one more linked list If I make it 1 to 1, it will be 1 to 1 In that case, true will return to me So this way we check whether my linked list is a palindrome or not I will summarize this a little more I have written two functions, one of them is my check palindrome Check palindrome first checks if head.next is null, then my linked list is always a palindrome After that I find out the middle How to find out the middle? With slow fast approach In which I increase the slow pointer from plus 1 and increase the fast pointer from plus 2 As soon as the fast pointer reaches the last, my slow pointer will reach the middle So I have returned the value of the middle node here Then my second step was to reverse the second half So I have taken the same three variables, current, previous and next Now I have performed four steps, initialized next After that, I changed the value of current next, then updated previous and current In the last, I took the head of the previous half and the head of the left half Then I checked that until the right half is not equal to null That is, until the middle of the second half is not over, I will keep comparing the left half with the right half If not equal to is found anywhere, then I return false In all other cases, I updated the left half from next and the right half from next And in the last, I returned true So in this way, we can check in any question In the question of linked list, if a linked list is a palindrome or not"
+}
